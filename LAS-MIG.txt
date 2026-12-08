@@ -1,0 +1,8 @@
+HEMSTÄLLNING – DESIGNFÖRSLAG
+Ladda upp hela innehållet, inklusive assets. Statisk HTML som fungerar på GitHub Pages och webbhotell.
+
+Bokningar går till företagets befintliga produktsidor. Offertformuläret för direkt sändning ligger också kvar på originalsidan. Det lokala mejlformuläret öppnar besökarens mejlprogram och påstår inte att något skickats. Kalkylatorn beräknar enbart ställningshyra från publicerad veckohyrestaxa, inga monteringskostnader eller skatteavdrag.
+
+Originalpriser behöver godkännas av företaget inför lansering. Inga obestyrkta stjärnbetyg, certifieringar eller ROT-löften har lagts till. Originalets H-symbol återgiven som skarp SVG med transparent bakgrund.
+
+SEO: unika titlar/beskrivningar, företagsdata och sitemap. Förslaget är noindex. Inför publicering på riktig domän: granska sakuppgifter, ta bort noindex och robots-blockering, ange rätt canonical/absoluta OG-adresser och förbered serveromdirigeringar från gamla adresser.
